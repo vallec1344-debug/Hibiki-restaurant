@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hibiki - Japanese Restaurant</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header id="header">
+        <div class="header-container">
+            <a href="#" class="logo">
+                <!-- <img src="logo.png" alt="Hibiki Logo" class="logo-img"> -->
+                <span class="logo-text">Hibiki</span>
+            </a>
+            <button class="menu-toggle" id="mobile-menu" aria-label="Abrir menú">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+            <nav class="nav-menu" id="nav-menu">
+                <ul>
+                    <li><a href="#inicio">Inicio</a></li>
+                    <li><a href="#especialidades">Menú</a></li>
+                    <li><a href="#nosotros">Nosotros</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section id="inicio" class="hero">
+            <div class="hero-overlay"></div>
+            <div class="hero-content">
+                <h1>Sabor de origen, resonancia en nuestras raíces.</h1>
+                <p>Expertos en Mar, Carne y Sushi en el Valle de Tumbaco.</p>
+                <a href="#especialidades" class="btn btn-primary">Ver Nuestras Especialidades</a>
+            </div>
+        </section>
+
+        <section id="pilares" class="pilares">
+            <div class="container">
+                <h2 class="section-title">Nuestros Tres Pilares</h2>
+                <div class="pilares-grid">
+                    <div class="pilar-card slide-up">
+                        <img src="logo-mar.png" alt="Del Mar" class="pilar-img">
+                        <h3>Del Mar</h3>
+                        <p>Mariscos frescos y pesca del día, preparados para resaltar su pureza y sabor.</p>
+                    </div>
+                    <div class="pilar-card slide-up" style="transition-delay: 0.1s;">
+                        <img src="logo-carne.png" alt="Cortes de Carne" class="pilar-img">
+                        <h3>Cortes de Carne</h3>
+                        <p>Carnes premium selladas a la perfección, ofreciendo texturas inigualables.</p>
+                    </div>
+                    <div class="pilar-card slide-up" style="transition-delay: 0.2s;">
+                        <img src="logo-sushi.png" alt="Sushi de Autor" class="pilar-img">
+                        <h3>Sushi de Autor</h3>
+                        <p>Técnica tradicional japonesa que se fusiona con sabores únicos e innovadores.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="especialidades" class="especialidades">
+            <div class="container">
+                <h2 class="section-title">Nuestras Especialidades</h2>
+                
+                <div class="menu-editorial-list">
+                    <!-- Plato 01 -->
+                    <div class="menu-editorial-row slide-up">
+                        <div class="menu-editorial-image-container">
+                            <div class="menu-editorial-image-bg"></div>
+                            <img src="hibiki-roll.png" alt="Hibiki Roll" class="menu-editorial-img">
+                        </div>
+                        <div class="menu-editorial-content">
+                            <span class="menu-editorial-number">01</span>
+                            <div class="menu-editorial-header">
+                                <h3>Hibiki Roll</h3>
+                                <span class="price">$10.99</span>
+                            </div>
+                            <p class="desc">Relleno de camarón salteado, cubierto con un mix especial y salsa acevichada.</p>
+                            <span class="menu-editorial-badge">Recomendado</span>
+                        </div>
+                    </div>
+
+                    <!-- Plato 02 -->
+                    <div class="menu-editorial-row slide-up">
+                        <div class="menu-editorial-image-container">
+                            <div class="menu-editorial-image-bg"></div>
+                            <img src="octopus-roll.png" alt="Octopus Roll" class="menu-editorial-img">
+                        </div>
+                        <div class="menu-editorial-content">
+                            <span class="menu-editorial-number">02</span>
+                            <div class="menu-editorial-header">
+                                <h3>Octopus Roll</h3>
+                                <span class="price">$9.99</span>
+                            </div>
+                            <p class="desc">Relleno de aguacate, queso crema y mérito pankonizado, gratinado con mix de pulpo de la casa.</p>
+                            <span class="menu-editorial-badge">Destacado</span>
+                        </div>
+                    </div>
+
+                    <!-- Plato 03 -->
+                    <div class="menu-editorial-row slide-up">
+                        <div class="menu-editorial-image-container">
+                            <div class="menu-editorial-image-bg"></div>
+                            <img src="ensalada-hibiki.png" alt="Ensalada Hibiki" class="menu-editorial-img">
+                        </div>
+                        <div class="menu-editorial-content">
+                            <span class="menu-editorial-number">03</span>
+                            <div class="menu-editorial-header">
+                                <h3>Ensalada Hibiki</h3>
+                                <span class="price">$9.99</span>
+                            </div>
+                            <p class="desc">Mix fresco de lechugas orgánicas, camarón a la parrilla, pulpo tierno, calamar y nuestra vinagreta especial de la casa.</p>
+                        </div>
+                    </div>
+
+                    <!-- Plato 04 -->
+                    <div class="menu-editorial-row slide-up">
+                        <div class="menu-editorial-image-container">
+                            <div class="menu-editorial-image-bg"></div>
+                            <img src="ramen-lomo.png" alt="Ramen de Lomo" class="menu-editorial-img">
+                        </div>
+                        <div class="menu-editorial-content">
+                            <span class="menu-editorial-number">04</span>
+                            <div class="menu-editorial-header">
+                                <h3>Ramen de Lomo o Cerdo</h3>
+                                <span class="price">$11.99</span>
+                            </div>
+                            <p class="desc">Caldo insignia cocido a fuego lento, fideos de trigo artesanales, vegetales de la huerta y lomo de cerdo marinado en su punto.</p>
+                        </div>
+                    </div>
+
+                    <!-- Plato 05 (Premium) -->
+                    <div class="menu-editorial-row highlight slide-up">
+                        <div class="menu-editorial-image-container">
+                            <div class="menu-editorial-image-bg"></div>
+                            <img src="tataki-hibiki.png" alt="Tataki Hibiki" class="menu-editorial-img">
+                        </div>
+                        <div class="menu-editorial-content">
+                            <span class="menu-editorial-number">05</span>
+                            <div class="menu-editorial-header">
+                                <h3>Tataki Hibiki</h3>
+                                <span class="price">$14.99</span>
+                            </div>
+                            <p class="desc">Nuestra opción de autor más premium. Finos cortes de carne sellados a la perfección en su punto ideal y bañados en salsa de reducción cítrica.</p>
+                            <span class="menu-editorial-badge premium">Experiencia Premium</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="center-btn">
+                    <a href="https://wa.me/593900000000" target="_blank" class="btn btn-premium slide-up">Solicitar Menú Completo</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="nosotros" class="nosotros">
+            <div class="container">
+                <!-- Fila 1: Sobre Nosotros -->
+                <div class="nosotros-row fade-in">
+                    <div class="nosotros-image-wrapper">
+                        <div class="nosotros-image-bg"></div>
+                        <img src="nosotros.jpg" alt="Interior Hibiki" class="nosotros-img">
+                    </div>
+                    <div class="nosotros-content slide-up">
+                        <span class="section-subtitle">Nuestra Historia</span>
+                        <h2 class="section-title left-align">Sobre Nosotros</h2>
+                        <p>En Hibiki somos la perfecta fusión entre los productos del mar, finos cortes de carne y la meticulosa técnica del sushi. Ofrecemos una experiencia gastronómica de autor única en el Valle de Tumbaco.</p>
+                        <p>Disfruta de nuestras exquisitas entradas frías y calientes, deliciosos pokes y acompaña cada plato con nuestra exclusiva coctelería.</p>
+                    </div>
+                </div>
+                
+                <!-- Fila 2: La Experiencia -->
+                <div class="nosotros-row reverse fade-in">
+                    <div class="nosotros-content slide-up">
+                        <span class="section-subtitle">Filosofía Culinaria</span>
+                        <h2 class="section-title left-align">La Experiencia Hibiki</h2>
+                        <p>Cada bocado está diseñado para resonar en el paladar. Seleccionamos rigurosamente ingredientes locales de temporada y productos importados para asegurar una frescura insuperable en cada corte.</p>
+                        <p>Nuestra barra ofrece coctelería artesanal y una selecta carta de sake e insumos pensados para armonizar los sabores del mar y de la tierra.</p>
+                    </div>
+                    <div class="nosotros-image-wrapper">
+                        <div class="nosotros-image-bg"></div>
+                        <img src="logo-filosofia.png" alt="Filosofía Hibiki" class="nosotros-img nosotros-logo-img">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contacto" class="contacto">
+            <div class="container">
+                <h2 class="section-title">Contacto y Ubicación</h2>
+                <div class="contacto-grid">
+                    <div class="contacto-info">
+                        <h3>Visítanos</h3>
+                        <p><strong>Dirección:</strong> Calle La Cerámica, Entre Ruta Viva e Interoceánica, Tumbaco, Quito (170102).</p>
+                        <p>Vive una velada inolvidable. Reserva tu mesa hoy mismo y déjate sorprender.</p>
+                        <a href="https://wa.me/593900000000" target="_blank" class="btn btn-premium slide-up" style="margin-top: 1.5rem;">Reservar Mesa</a>
+                    </div>
+                    <div class="map-container">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15959.043132644265!2d-78.40698110255306!3d-0.21045377561845185!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x91d5910000000001%3A0x6b1dbfc6a9d0f30c!2sTumbaco%2C%20Quito!5e0!3m2!1sen!2sec!4v1718816401037!5m2!1sen!2sec" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Hibiki - Japanese Restaurant. Todos los derechos reservados.</p>
+            <p>Calle La Cerámica, Entre Ruta Viva e Interoceánica, Tumbaco, Quito.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
